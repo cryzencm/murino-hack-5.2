@@ -1,5 +1,8 @@
 
--- MURINO HORROR | PRIVATE CHEAT v3.7
+-- МАХИТО СОСЁТ ХУЙ!!!!!!!!!
+
+
+
 -- Initializing exploit environment...
 
 local Players = game:GetService("Players")
@@ -8,7 +11,7 @@ local TweenService = game:GetService("TweenService")
 local Player = Players.LocalPlayer
 local PlayerGui = Player:WaitForChild("PlayerGui")
 
--- Fake initialization
+-- initialization
 local function Initialize()
     print("[MurinoCheat] Loading modules...")
     task.wait(0.5)
@@ -82,7 +85,7 @@ local function CreateButton(name, callback)
     end)
 end
 
--- Fake cheat modules
+-- cheat modules
 local Features = {
     "Скорость",
     "Автофарм",
@@ -101,7 +104,7 @@ for _, name in ipairs(Features) do
     end)
 end
 
--- Fake status
+-- status
 local Status = Instance.new("TextLabel")
 Status.Size = UDim2.new(1, -20, 0, 25)
 Status.Position = UDim2.new(0, 10, 1, -30)
